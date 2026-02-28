@@ -1,0 +1,20 @@
+<svg width="760" height="340" viewBox="0 0 760 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M42 197
+       C48 150 106 92 188 60
+       C268 28 370 22 438 40
+       C500 56 525 92 520 136
+       C514 188 464 222 396 223
+       C336 224 286 204 290 170
+       C295 138 341 114 405 108
+       C474 102 551 111 608 140
+       C663 167 699 212 711 258
+       C720 293 711 313 696 319
+       C680 326 669 313 675 295"
+    stroke="#B86B42"
+    stroke-opacity="0.26"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
